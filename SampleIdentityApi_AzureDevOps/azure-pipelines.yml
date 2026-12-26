@@ -1,5 +1,12 @@
+#trigger:
+#- main
 trigger:
-- main
+  branches:
+    include:
+      - master 
+  paths:
+    include:
+      - SamppleIdentityApi_AzureDevOps/*
 
 pool:
   vmImage: ubuntu-latest

@@ -1,8 +1,16 @@
+#trigger:
+#  branches:
+#      include:
+#        - master          # oder master, je nachdem wie der Hauptbranch heißt
+#        - feature/*     # Alle Branches, die mit feature/ beginnen
+
 trigger:
   branches:
-      include:
-        - master          # oder master, je nachdem wie der Hauptbranch heißt
-        - feature/*     # Alle Branches, die mit feature/ beginnen
+    include:
+      - master 
+  paths:
+    include:
+      - SamppleAppApi_AzureDevOps/*
 
 pool:
   vmImage: ubuntu-latest

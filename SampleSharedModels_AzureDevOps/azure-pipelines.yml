@@ -1,5 +1,12 @@
-﻿trigger:
-- master
+﻿#trigger:
+#- master
+trigger:
+  branches:
+    include:
+      - master 
+  paths:
+    include:
+      - SamppleSharedModels_AzureDevOps/*
 
 pool:
   vmImage: 'windows-latest'
