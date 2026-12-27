@@ -104,7 +104,7 @@ steps:
   displayName: Build Docker image
   inputs:
     command: build
-    Dockerfile: Dockerfile
+    Dockerfile: SampleDataAccessApi_AzureDevOps/Dockerfile
     repository: $(DOCKERHUB_USERNAME)/sampledataaccessapi
     tags: |
       latest
