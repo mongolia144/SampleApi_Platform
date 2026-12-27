@@ -63,14 +63,14 @@ steps:
 # ---------------------------------------------------------
 - script: |
     cd SampleDataAccessApi_AzureDevOps/SampleDataAccessApi
-    dotnet ef migrations bundle --output ../efbundle --force
+    dotnet ef migrations SampleDataAccessApi_AzureDevOps/bundle --output ../efbundle --force
   displayName: Build EF migration bundle
 
 # ---------------------------------------------------------
 # Make bundle executable
 # ---------------------------------------------------------
 - script: |
-    chmod +x efbundle
+    chmod +x SampleDataAccessApi_AzureDevOps/efbundle
   displayName: Make EF bundle executable
 
 # ---------------------------------------------------------
