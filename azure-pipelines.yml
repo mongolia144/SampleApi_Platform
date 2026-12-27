@@ -10,7 +10,7 @@ trigger:
       - master 
   paths:
     include:
-      - SamppleAppApi_AzureDevOps/*
+      - SampleAppApi_AzureDevOps/*
 
 pool:
   vmImage: ubuntu-latest
@@ -55,7 +55,7 @@ steps:
 # Test + Coverage
 # ---------------------------------------------------------
 - script: |
-    dotnet test SampleAppApi.sln --configuration Release --collect:"XPlat Code Coverage"
+    dotnet test SampleAppApi_AzureDevOps/SampleAppApi.sln --configuration Release --collect:"XPlat Code Coverage"
   displayName: Run tests with coverage
 
 # ---------------------------------------------------------
