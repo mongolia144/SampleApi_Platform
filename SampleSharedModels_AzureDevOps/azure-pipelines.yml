@@ -7,7 +7,7 @@ trigger:
       - master 
   paths:
     include:
-      - SamppleSharedModels_AzureDevOps/*
+      - SampleSharedModels_AzureDevOps/*
 
 pool:
   vmImage: 'windows-latest'
@@ -30,7 +30,7 @@ steps:
 - task: CopyFiles@2
   displayName: Copy NuGet package
   inputs:
-    SourceFolder: '$(Build.SourcesDirectory)/bin/Release'
+    SourceFolder: '$(Build.SourcesDirectory)/SampleSharedModels_AzureDevOps/bin/Release'
     Contents: '*.nupkg'
     TargetFolder: '$(Build.ArtifactStagingDirectory)'
 
