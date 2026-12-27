@@ -6,7 +6,7 @@ trigger:
       - master 
   paths:
     include:
-      - SamppleAuthApi_AzureDevOps/*
+      - SampleAuthApi_AzureDevOps/*
 
 pool:
   vmImage: ubuntu-latest
@@ -51,7 +51,7 @@ steps:
 # Test + Coverage
 # ---------------------------------------------------------
 - script: |
-    dotnet test SampleAuthApi.sln --configuration Release --collect:"XPlat Code Coverage"
+    dotnet test SampleAuthApi_AzureDevOps/SampleAuthApi.sln --configuration Release --collect:"XPlat Code Coverage"
   displayName: Run tests with coverage
 
 # ---------------------------------------------------------
@@ -71,7 +71,7 @@ steps:
   displayName: Build Docker image
   inputs:
     command: build
-    Dockerfile: Dockerfile
+    Dockerfile: SampleAuthApi_AzureDevOps/Dockerfile
     repository: $(DOCKERHUB_USERNAME)/sampleauthapi
     tags: |
       latest
