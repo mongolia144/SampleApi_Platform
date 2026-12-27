@@ -15,7 +15,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddKeyedScoped<IDataAccessClient, DataAccessClientDapr>("dapr");
 builder.Services.AddKeyedScoped<IDataAccessClient, DataAccessClientBus>("bus");
-//builder.Services.AddScoped<IDataAccessClient, DataAccessClientDapr>();
+///builder.Services.AddScoped<IDataAccessClient, DataAccessClientDapr>();
 //builder.Services.AddScoped<IDataAccessBusClient, DataAccessClientBus>();
 builder.Services.AddScoped<IBusSender, BusSender>();
 
