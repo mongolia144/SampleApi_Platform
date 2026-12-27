@@ -9,7 +9,7 @@ trigger:
       - master 
   paths:
     include:
-      - SamppleDataAccessApi_AzureDevOps/*
+      - SampleDataAccessApi_AzureDevOps/*
 pool:
   vmImage: ubuntu-latest
 
@@ -62,7 +62,7 @@ steps:
 # Build EF migration bundle
 # ---------------------------------------------------------
 - script: |
-    cd SampleDataAccessApi
+    cd SampleDataAccessApi_AzureDevOps/SampleDataAccessApi
     dotnet ef migrations bundle --output ../efbundle --force
   displayName: Build EF migration bundle
 
@@ -84,7 +84,7 @@ steps:
 # Test + Coverage
 # ---------------------------------------------------------
 - script: |
-    dotnet test SampleDataAccessApi.sln --configuration Release --collect:"XPlat Code Coverage"
+    dotnet test SampleDataAccessApi_AzureDevOps/SampleDataAccessApi.sln --configuration Release --collect:"XPlat Code Coverage"
   displayName: Run tests with coverage
 
 # ---------------------------------------------------------
