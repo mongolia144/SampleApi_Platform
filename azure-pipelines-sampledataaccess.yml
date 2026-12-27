@@ -55,8 +55,8 @@ steps:
 # Install EF Toolsgit add
 # ---------------------------------------------------------
 - script: |
-    dotnet tool install --global dotnet-ef
-  displayName: Install EF Tools
+    dotnet tool install --global dotnet-ef --version 8.0.11
+  displayName: Install EF Tools 
 
 # ---------------------------------------------------------
 # Build EF migration bundle
