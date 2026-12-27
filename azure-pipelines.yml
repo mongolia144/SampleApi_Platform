@@ -75,7 +75,7 @@ steps:
   displayName: Build Docker image
   inputs:
     command: build
-    Dockerfile: SamppleAppApi_AzureDevOps/Dockerfile
+    Dockerfile: SampleAppApi_AzureDevOps/Dockerfile
     repository: $(DOCKERHUB_USERNAME)/sampleappapi
     tags: |
       latest
