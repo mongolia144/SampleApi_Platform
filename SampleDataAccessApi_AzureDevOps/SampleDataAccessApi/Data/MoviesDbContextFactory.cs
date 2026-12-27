@@ -16,6 +16,6 @@ public class MoviesDbContextFactory : IDesignTimeDbContextFactory<MoviesDbContex
         // The connectionstring can be a dummy value. 
         //This class needs to be placed in the same folder as the MoviesDataContext.
         optionsBuilder.UseSqlServer("Server=localhost;Database=Movies;User Id=sa;Password=YourPassword;TrustServerCertificate=True");
-        return new MoviesDbContext(optionsBuilder);
+        return new MoviesDbContext(optionsBuilder.Options);
     }
 }   
