@@ -51,7 +51,7 @@ steps:
 # Test + Coverage
 # ---------------------------------------------------------
 - script: |
-    dotnet test SampleAuthApi.sln --configuration Release --collect:"XPlat Code Coverage"
+    dotnet test SampleAuthApi_AzureDevOps/SampleAuthApi.sln --configuration Release --collect:"XPlat Code Coverage"
   displayName: Run tests with coverage
 
 # ---------------------------------------------------------
