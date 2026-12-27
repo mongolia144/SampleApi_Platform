@@ -77,7 +77,7 @@ steps:
 # Run EF migration bundle
 # ---------------------------------------------------------
 - script: |
-    ./efbundle --connection "$(sampleapiDBConnectionstring)"
+    ./SampleDataAccessApi_AzureDevOps/efbundle --connection "$(sampleapiDBConnectionstring)"
   displayName: Run EF migration bundle
 
 # ---------------------------------------------------------
