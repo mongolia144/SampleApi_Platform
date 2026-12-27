@@ -63,7 +63,7 @@ steps:
 # ---------------------------------------------------------
 - script: |
     cd SampleDataAccessApi_AzureDevOps/SampleDataAccessApi
-    dotnet ef migrations SampleDataAccessApi_AzureDevOps/bundle --output ../efbundle --force
+    dotnet ef migrations bundle --output ../efbundle --force
   displayName: Build EF migration bundle
 
 # ---------------------------------------------------------
